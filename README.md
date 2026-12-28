@@ -10,3 +10,10 @@ I’m a first-year Intelligent Construction student exploring BIM automation and
 
 我希望智能体先问一句：“一样”指构件类型相同，还是截面尺寸相同？查完以后，我想点开每根柱子，在模型里核对答案。
 
+### 个人项目 · Projects
+
+**[EjectFlow](https://github.com/jifvel/EjectFlow)** · C# / WinForms / Windows API
+
+遇到“设备正在使用中”，我想先知道哪个应用还开着文件。我把自己的 U 盘弹出脚本改成了一个桌面工具，可以查看指定文件的占用情况，弹出前还会重新核对设备，避免选错盘。
+
+[查看界面](https://github.com/jifvel/EjectFlow/blob/main/docs/example.png) · [设计与测试](https://github.com/jifvel/EjectFlow/blob/main/docs/design.md) · [English](https://github.com/jifvel/EjectFlow/blob/main/README.en.md)
